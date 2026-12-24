@@ -1,0 +1,17 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "etch",
+  "description": "باقات كورس Etch AI",
+  "owner": {
+    "name": "Etch AI",
+    "url": "https://etchstudios.app"
+  },
+  "plugins": [
+    {
+      "name": "etch-course",
+      "source": "./plugins/etch-course",
+      "description": "Claude يمشي معاك بطريقة الكورس: بالمصري، وببساطة، وخطوة خطوة",
+      "homepage": "https://course.etchstudios.app"
+    }
+  ]
+}

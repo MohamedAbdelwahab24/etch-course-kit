@@ -1,0 +1,10 @@
+{
+  "name": "etch-course",
+  "version": "0.1.0",
+  "description": "Claude يمشي معاك بطريقة الكورس: بالمصري، وببساطة، وخطوة خطوة",
+  "author": {
+    "name": "Etch AI",
+    "url": "https://etchstudios.app"
+  },
+  "homepage": "https://course.etchstudios.app"
+}
