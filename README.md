@@ -4,14 +4,19 @@
 
 ## التسطيب
 
-جوه Claude Code، اكتب الأمرين دول، واحد ورا التاني:
+افتح الـ Terminal، واكتب الأمر الأول:
 
 ```
-/plugin marketplace add MohamedAbdelwahab24/etch-course-kit
-/plugin install etch-course@etch
+claude plugin marketplace add MohamedAbdelwahab24/etch-course-kit
 ```
 
-وبعدها جرّب: «أنا في درس 0.10».
+وبعده الأمر التاني:
+
+```
+claude plugin install etch-course@etch
+```
+
+لو Claude Code مفتوح، اقفله وافتحه تاني. وبعدها جرّب: «أنا في درس 0.10».
 
 ## جواها إيه
 
