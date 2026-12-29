@@ -16,13 +16,13 @@ claude plugin marketplace add MohamedAbdelwahab24/etch-course-kit
 claude plugin install etch-course@etch
 ```
 
-لو Claude Code مفتوح، اقفله وافتحه تاني. وبعدها جرّب: «أنا في درس 0.10».
+لو Claude Code مفتوح، اقفله وافتحه تاني. وبعدها جرّب: «أنا في درس 0.10.1».
 
 ## جواها إيه
 
 | الـ Skill | بتشتغل لما تقول |
 |---|---|
-| `course` | «أنا في درس 0.8» |
+| `course` | «أنا في درس 0.8.1» |
 | `explain-simply` | «يعني إيه كذا؟» |
 | `start-project` | «عندي فكرة وعايز أبدأ» |
 | `save-work` | «احفظ الشغل» |
@@ -35,16 +35,23 @@ claude plugin install etch-course@etch
 - `start`: أول صفحة، زي ما خلصت في الوحدة 0.6.
 - `finish`: نفس الصفحة في آخر المسار 0.
 
-عشان تجيبهم على جهازك، افتح الـ Terminal في فولدر جديد بعيد عن مشروعك، واكتب:
+عشان تجيبهم على جهازك، افتح الـ Terminal في فولدر جديد بعيد عن المشروع بتاعك، واكتب:
 
 ```
 git clone https://github.com/MohamedAbdelwahab24/etch-course-kit
 ```
 
-افتح `index.html` من كل فولدر، وقارن. وماتنسخش `finish` فوق مشروعك.
+افتح `index.html` من كل فولدر، وقارن. وماتنسخش `finish` فوق المشروع بتاعك.
 
 ## ملاحظات
 
-النسخة 0.1.0 فيها دروس المسار 0. كل مسار جديد هيزوّد اللي بتاعه.
+النسخة 0.2.0 فيها أسامي دروس الكورس كلها: 201 درس في 5 مسارات. الخطوات نفسها في صفحة كل درس.
+
+عندك نسخة أقدم؟ اكتب:
+
+```
+claude plugin marketplace update etch
+claude plugin update etch-course@etch
+```
 
 الباقة نفسها ملفات كلام بس: مابتشغّلش برامج، ومابتبعتش أي حاجة لحد.
